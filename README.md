@@ -77,11 +77,6 @@ NotifyHub/
 │               ├── SMSServiceAdapter.java
 │               └── WebhookServiceAdapter.java
 │
-├── bin/                                     # Compiled classes
-├── build.bat                                # Windows build script
-├── build.sh                                 # Linux/Mac build script
-├── run.bat                                  # Windows run script
-├── run.sh                                   # Linux/Mac run script
 └── README.md                                # This file
 ```
 
@@ -277,16 +272,6 @@ adapter.send("Title", "Message", "user@example.com");
 ## Usage
 
 ### Compilation
-
-**Windows:**
-```bash
-build.bat
-```
-
-**Linux/Mac:**
-```bash
-bash build.sh
-```
 
 **Manual Compilation:**
 ```bash
